@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    background-color: rgb(111, 6, 6);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: black;
+    text-shadow: 1px 1px 2px gold, -1px -1px 2px gold, -1px 1px 2px gold, 1px -1px 2px gold;
+}
+
+main {
+   text-align: center;
+   flex: 1;
+}
+
+#generate {
+    background-color: gold;
+    padding: 12px 14px;
+    margin-bottom: 50px;
+}
+
+#author {
+    font-weight: bold;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+#portrait {
+    max-width: 250px;
+    height: auto;
+    margin: 0 auto;
+}
+
+footer {
+    background-color: gold;
+    color: black;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 10px 0;
+}
